@@ -31,7 +31,7 @@ https://zilong7728.github.io/Collect-IPTV/
 
 ## ⏱️ Last Run Time
 
-<!-- Last Run Time --> 2026-12-27 07:17:22 CST
+<!-- Last Run Time --> 2026-12-27 11:30:24 CST
 
 ## 🔗 Generated File Link
 
